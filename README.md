@@ -44,7 +44,6 @@ npm install
 npm run dev      # servidor de desenvolvimento
 npm run build    # gera a pasta dist/
 ```
-
 ## Publicar
 
 O roteador usa hash (`/#/rota`), então funciona em qualquer hospedagem estática sem configurar
@@ -56,5 +55,6 @@ redirecionamentos.
 
 ## Dupla
 
-- Victor Luiz Koba Batista
 - Rodrigo Santos Graça
+- Victor Luiz Koba Batista
+
